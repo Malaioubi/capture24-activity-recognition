@@ -1,0 +1,5 @@
+,macro_f1,cohen_kappa
+Logistic regression,0.573,0.488
+Random forest,0.63,0.559
+RF + mode filter (5 windows),0.653,0.618
+RF + HMM,0.698,0.681

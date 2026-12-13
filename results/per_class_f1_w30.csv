@@ -1,0 +1,5 @@
+model,f1_sleep,f1_sedentary,f1_light,f1_moderate-vigorous
+Logistic regression,0.811,0.653,0.6,0.451
+Random forest,0.853,0.78,0.626,0.406
+RF + mode filter (5 windows),0.897,0.83,0.663,0.424
+RF + HMM,0.927,0.863,0.691,0.448

@@ -1,0 +1,4 @@
+,"this project (20 participants, 5-fold grouped CV)","this project (20 participants, 5-fold grouped CV)","Chan et al. 2024 (151 participants, held-out test set)","Chan et al. 2024 (151 participants, held-out test set)"
+,macro_f1,cohen_kappa,macro_f1,cohen_kappa
+Random forest,0.627,0.571,0.711,0.665
+RF + HMM,0.698,0.68,0.789,0.772

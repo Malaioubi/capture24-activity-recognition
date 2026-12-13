@@ -1,0 +1,12 @@
+{
+ "participants": 20,
+ "recorded_h": 517.5,
+ "annotated_h": 322.5,
+ "all_timestamps_monotonic": true,
+ "sampling_steps_not_10ms": 2,
+ "participants_with_gaps_gt_1s": 2,
+ "gap_h_total": 6.2,
+ "missing_samples": 0,
+ "nonwear_h": 0.0,
+ "unmapped_annotation_samples": 0
+}

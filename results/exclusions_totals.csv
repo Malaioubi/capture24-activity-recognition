@@ -1,0 +1,9 @@
+,10 s windows,30 s windows
+windows_total,186338,62126
+excluded_short_window,24,23
+excluded_nan_signal,0,0
+excluded_unlabelled,68538,21964
+windows_kept_labelled,117776,40139
+kept_flagged_nonwear_gt50pct,0,0
+kept_label_purity_lt1,2,89
+kept_partially_labelled,3151,3006
