@@ -1,0 +1,17 @@
+# Data: CAPTURE-24 must never be committed (participant confidentiality, see README)
+data/
+*.csv.gz
+*.zip
+*.pkl
+*.parquet
+derived/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
